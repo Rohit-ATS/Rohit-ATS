@@ -29,6 +29,9 @@ UA_LEGACY = "Mozilla/5.0 (Windows NT 5.1)"
 
 FACES = {
     # key            family                weights
+    # The profile is cut from the same type as rohitmaruri.is-a.dev: Inter for
+    # everything that reads as voice, JetBrains Mono for anything that reads as data.
+    "sans": ("Inter", (400, 600, 700)),
     "display": ("Space Grotesk", (300, 500, 700)),
     "mono": ("JetBrains Mono", (400, 700)),
     # The serif carries the voice lines. LexisGuide sets those in Georgia, which is a
@@ -36,7 +39,7 @@ FACES = {
     # <img> document; Lora is the nearest OFL equivalent and can be embedded.
     "serif": ("Lora", (400, 500)),
 }
-LICENSE = "Space Grotesk, JetBrains Mono and Lora, SIL Open Font License 1.1"
+LICENSE = "Inter, Space Grotesk, JetBrains Mono and Lora, SIL Open Font License 1.1"
 
 
 def _get(url: str, ua: str = UA) -> bytes:

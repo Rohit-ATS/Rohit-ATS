@@ -1,151 +1,118 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/main/assets/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/main/assets/banner-light.svg" width="100%" alt="Rohit Maruri — Agent &amp; Developer Infrastructure, B.S. Computer Science at San Francisco Bay University">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/main/assets/hero-dark.svg">
+  <img src="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/main/assets/hero-light.svg" width="100%" alt="Rohit Maruri — I build AI systems and the infra under them. B.S. Computer Science, San Francisco Bay University.">
 </picture>
 
-**[Featured Projects](#featured-projects) · [Engineering](#selected-engineering-work) · [Hackathons](#hackathons) · [Research](#research--experience) · [Toolkit](#toolkit)**
+<br>
+
+[![Website](https://img.shields.io/badge/rohitmaruri.is--a.dev-5B5BF6?style=flat-square&logo=googlechrome&logoColor=white)](https://rohitmaruri.is-a.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-3F3F46?style=flat-square)](https://www.linkedin.com/in/rohitmaruri/)
+[![Email](https://img.shields.io/badge/Email-3F3F46?style=flat-square&logo=gmail&logoColor=white)](mailto:rohitmaruriats@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-3F3F46?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/rohitmaruriats/)
 
 </div>
 
-## The stack
+### About
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/main/assets/stack-dark.svg">
-  <img src="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/main/assets/stack-light.svg" width="100%" alt="Languages, data & graph, AI & agents, interface, and infrastructure tools, by layer">
-</picture>
+CS student at **San Francisco Bay University** and an undergraduate researcher working on
+vision-language models, LLMs, and AWS Trainium. Founder of **Vivedly Labs**. I ship fast,
+and I care most about the seam where models meet real systems.
 
-## The work, as a graph
+Grew up between Hyderabad and Dayton, Ohio. Ran IT at my high school, founded my first
+company at 18, and have since been accepted to Founder Institute Silicon Valley and the
+NVIDIA Inception Program.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/main/assets/constellation-dark.svg">
-  <img src="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/main/assets/constellation-light.svg" width="100%" alt="Four shipped projects drawn as a graph, with shared technology as shared nodes">
-</picture>
+### Stack
 
-## Featured projects
+**Languages**
 
-Projects from my resume, focused on applied AI, real-world workflows, and collaborative systems.
+![Python](https://img.shields.io/badge/Python-3F3F46?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-3F3F46?style=flat-square&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3F3F46?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-3F3F46?style=flat-square&logo=javascript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-3F3F46?style=flat-square&logo=postgresql&logoColor=white)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🦯 GuideEye</h3>
-      <p>Accessibility app combining obstacle-aware navigation, real-time object detection, and Google Maps data to support visually impaired travelers.</p>
-      <p><strong>5,000+ route scenarios</strong> analyzed · Sign-language translation at <strong>97% accuracy</strong> · Split mobile/cloud processing under <strong>2,000 ms</strong></p>
-      <sub>🏆 Finalist · Stanford-UC Berkeley Big Game Day Hackathon</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔥 FireWatch</h3>
-      <p>Wildfire response platform that brings together live camera imagery, NASA FIRMS hotspots, and weather data for a three-signal view of incidents.</p>
-      <p><strong>Federated learning</strong> across three stations with Flower FedAvg · Human-approved dispatch · Three incident review and status endpoints</p>
-      <sub>🥈 2nd place · Flower Labs Collaborative Agent Hackathon at Stanford</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚀 Crimson Exodus</h3>
-      <p>Multiplayer Mars survival game using NASA satellite and rover data for terrain analysis and AI-assistant training.</p>
-      <p><strong>5 datasets</strong> · <strong>15+</strong> environmental and survival constraints · Real-time multiplayer for <strong>50+</strong> simultaneous sessions</p>
-      <sub>🛰️ Built for NASA Space Apps 2026</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 Mesa AI</h3>
-      <p>Agentic workflow built for a real business to automate administrative processes and return time to the team.</p>
-      <p>Automated <strong>80%</strong> of administrative work · Saved <strong>20+ hours per week</strong> · <strong>97% workflow success rate</strong></p>
-      <sub>🏅 Stanford 30×30 Business Hackathon</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💼 Relay CRM</h3>
-      <p>AI-native CRM built in a one-day hackathon sprint: CSV import → account/contact/deal records → AI-drafted outreach → human approval → simulated reply → auto-updated records.</p>
-      <p>Next.js App Router · TypeScript · Zod-validated AI JSON · dark, Attio-style UI</p>
-      <sub>⚡ Built in a single day · <a href="https://github.com/Rohit-ATS/Relay-CRM">Relay-CRM</a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔒 Airlock</h3>
-      <p>Proves an irreversible production change — schema migrations, data ops, right-to-erasure — on a shadow copy before anyone approves it.</p>
-      <p>TypeScript · Next.js 15 · Postgres shadow branches · MCP server · hash-chain ledger</p>
-      <sub>✅ 201 tests / 24 suites · <a href="https://github.com/Rohit-ATS/Airlock">Airlock</a></sub>
-    </td>
-  </tr>
-</table>
+**AI & agents**
 
-## Selected engineering work
+![Bedrock AgentCore](https://img.shields.io/badge/Bedrock%20AgentCore-3F3F46?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-3F3F46?style=flat-square&logo=anthropic&logoColor=white)
+![LLM systems](https://img.shields.io/badge/LLM%20systems-5B5BF6?style=flat-square)
+![Vision–language models](https://img.shields.io/badge/Vision–language%20models-5B5BF6?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-5B5BF6?style=flat-square)
+![Semantic retrieval](https://img.shields.io/badge/Semantic%20retrieval-5B5BF6?style=flat-square)
+![BM25](https://img.shields.io/badge/BM25-5B5BF6?style=flat-square)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/main/assets/projects-dark.svg">
-  <img src="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/main/assets/projects-light.svg" width="100%" alt="Five shipped projects, one row each: what it is, what it's built from, and the number on it that's checkable">
-</picture>
+**Data & systems**
 
-[LexisGuide](https://github.com/k1lst1x/LexisGuide) · [DOCKET](https://github.com/k1lst1x/DOCKET) · [FORGE](https://github.com/k1lst1x/FORGE) · [Airlock](https://github.com/Rohit-ATS/Airlock) · [Semantic Output Cache](https://github.com/Rohit-ATS/semantic-output-cache) — every repository is public, MIT, and has its tests in it.
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3F3F46?style=flat-square&logo=postgresql&logoColor=white)
+![Aurora DSQL](https://img.shields.io/badge/Aurora%20DSQL-3F3F46?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-3F3F46?style=flat-square&logo=sqlite&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-3F3F46?style=flat-square&logo=postgresql&logoColor=white)
+![Graph databases](https://img.shields.io/badge/Graph%20databases-3F3F46?style=flat-square&logo=neo4j&logoColor=white)
+![Distributed systems](https://img.shields.io/badge/Distributed%20systems-5B5BF6?style=flat-square)
 
-## Hackathons
+**Engineering**
 
-A regular hackathon competitor — recent builds span agent safety gating, supply-chain security, self-healing scrapers, voice-driven payroll, and graph-based incident response.
+![React](https://img.shields.io/badge/React-3F3F46?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-3F3F46?style=flat-square&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-3F3F46?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-3F3F46?style=flat-square&logo=nodedotjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-3F3F46?style=flat-square&logo=electron&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-3F3F46?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-3F3F46?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-3F3F46?style=flat-square&logo=githubactions&logoColor=white)
+![CodeQL](https://img.shields.io/badge/CodeQL-3F3F46?style=flat-square&logo=github&logoColor=white)
 
-| Event | Build | Focus |
-|---|---|---|
-| Zero Downtime Hackathon | **FORGE** | Agent that builds software from a brief, then audits and self-repairs what it ships |
-| Hack Hydra · HydraDB OSS Hackathon | **Blast Radius** | npm supply-chain incident response over 36K+ packages, solo build |
-| Agent Harness Hackathon (WeMakeDevs × TrueFoundry) | **AIRLOCK** | Irreversible production changes behind sandbox-proven rollback certificates |
-| Into the Scrape-Verse | **SYMBIOTE** | Self-healing data plane for scrapers, tracking AI pricing/model deprecation |
-| Collaborative Agent Hackathon @ Stanford (Flower Labs) | **FireWatch** | Federated wildfire detection — 🥈 2nd place |
-| Graph Hacks: Context for AI Agents (FalkorDB) | **BLACKBOX** | On-call incident agent over a graph database |
-| Monad Metropolis | **Remi** | Voice-driven cross-border payroll for US small businesses |
-| 30×30 Real Business AI Buildathon @ Stanford | **Mesa AI** | Agentic automation for a real small business |
-| AssemblyAI Dictation Hackathon | — | Real-time dictation on AssemblyAI's beta API |
-| AWS Agents for Humans (Devpost) | — | Agent built on the Strands Agents SDK |
+**Cloud & research**
 
-## Research & experience
+![AWS](https://img.shields.io/badge/AWS-3F3F46?style=flat-square)
+![S3 Vectors](https://img.shields.io/badge/S3%20Vectors-3F3F46?style=flat-square)
+![Trainium / Neuron](https://img.shields.io/badge/Trainium%20%2F%20Neuron-3F3F46?style=flat-square)
+![Federated learning](https://img.shields.io/badge/Federated%20learning-5B5BF6?style=flat-square)
+![Flower](https://img.shields.io/badge/Flower-5B5BF6?style=flat-square)
 
-**Undergraduate Student Researcher · San Francisco Bay University**
-Working with machine-learning models, vision-language models, and large language models. Current research includes image-based prediction, evaluation workflows over five large datasets, AWS Trainium/Neuron, and multi-agent drone-swarm simulation. Recent experiments measured **92% model accuracy** and **sub-5,000 ms VLM latency**.
+### Projects
 
-**Information Technology Assistant · The Clarion**
-Rebuilt the publication's online reading experience, supporting growth from **500 to 3,000 monthly readers**. Also improved customer-support intake and email routing, publishing pipelines, access controls, and day-to-day IT operations.
+| | What it is | Result |
+| :-- | :-- | :-- |
+| **GuideEye** | Accessibility app pairing obstacle-aware navigation and real-time object detection with camera-based sign-language translation. | 97% translation accuracy · Finalist, Stanford–UC Berkeley Big Game Day |
+| **FireWatch** | Wildfire response platform fusing live camera imagery, NASA FIRMS hotspots, and weather into one view, trained with Flower FedAvg across three stations. | 🥈 2nd place, Flower Labs Collaborative Agent Hackathon at Stanford |
+| **Airlock** | Proves an irreversible production change — migrations, data ops, right-to-erasure — on a shadow copy before anyone approves it. | 201 tests across 24 suites · [repo](https://github.com/Rohit-ATS/Airlock) |
+| **Crimson Exodus** | Multiplayer Mars survival game built on NASA satellite and rover data for terrain analysis. | 5 datasets · 50+ concurrent sessions · NASA Space Apps 2026 |
+| **Mesa AI** | Agentic workflow built for a real small business to take over its administrative processes. | 80% of admin work automated · Stanford 30×30 Buildathon |
+| **Relay CRM** | AI-native CRM built in a one-day sprint: CSV import → records → AI-drafted outreach → human approval. | Shipped in a single day · [repo](https://github.com/Rohit-ATS/Relay-CRM) |
 
-**IT Assistant · Dominion Academy of Dayton**
-Supported more than **60 devices**, resolved **500+ support tickets**, and helped manage access for **160 accounts**.
+### Experience
 
-## Toolkit
+**Undergraduate Student Researcher** · San Francisco Bay University · *Aug 2026 – present*<br>
+VLM/LLM training to 92% accuracy, evaluation workflows across five datasets, AWS Trainium/Neuron benchmarking, and VLM-based drone-swarm simulation.
 
-| Area | Tools and focus |
-|---|---|
-| **Languages** | Python · C++ · TypeScript · JavaScript · SQL |
-| **AI & agents** | LLM systems · vision-language models · AWS Bedrock AgentCore · embeddings · semantic retrieval · BM25 · MCP |
-| **Data & systems** | PostgreSQL · Aurora DSQL · SQLite · pgvector · graph databases · distributed-system design |
-| **Product engineering** | React · Next.js · FastAPI · Node.js · Electron · Docker · GitHub Actions · CodeQL |
-| **Cloud & research** | AWS · S3 Vectors · Trainium/Neuron · federated learning · Flower |
+**Founder** · Vivedly Labs Inc. · *Jan 2026 – Aug 2026*<br>
+Shipped an AI desktop coworker MVP in three weeks. Platform now supports 5,000+ tasks and 300+ workflows.
 
-## Education
+**Founder** · Talvet AI · *Jan 2026 – Aug 2026*<br>
+AI automation for 5 mid-size enterprises and 10 SMBs in India. 50+ workflows shipped.
 
-**B.S. Computer Science · San Francisco Bay University** · GPA **4.0**
-Student Researcher · ACM · IEEE
+**IT Assistant** · The Clarion · *Aug 2025 – Dec 2025*<br>
+Rebuilt the reading portal; monthly readership grew from 500 to 3,000.
 
-## Activity
+### Activity
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/output/stats-dark.svg">
-  <img src="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/output/stats-light.svg" width="100%" alt="GitHub contribution and repository statistics">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/output/contrib-dark.svg">
+  <img src="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/output/contrib-light.svg" width="100%" alt="Rohit Maruri's GitHub contribution graph over the last year">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Rohit-ATS/Rohit-ATS/output/snake-light.svg" width="100%" alt="Contribution graph snake animation">
-</picture>
+<sub>yes, the weekends count</sub>
 
-</div>
+<br><br>
 
-<div align="center">
+**Open to SWE / ML internships, research collaborations, and building with ambitious teams.**
 
-> *“Build useful things. Measure what matters. Make the evidence visible.”*
-
-**Open to internships, research collaborations, and building with ambitious teams.**
-
-[Say hello](mailto:rohitmaruriats@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rohitmaruri/) · [LeetCode](https://leetcode.com/u/rohitmaruriats/) · [Codeforces](https://codeforces.com/profile/rohitmaruriats)
+[rohitmaruri.is-a.dev](https://rohitmaruri.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/rohitmaruri/) · [rohitmaruriats@gmail.com](mailto:rohitmaruriats@gmail.com)
 
 </div>
